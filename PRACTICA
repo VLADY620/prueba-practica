@@ -37,3 +37,34 @@ SINO
 IMPRIMIR "El número " + nuevoArreglo  " es impar") 
 FIN SI 
 FIN PARA 
+
+
+Primeramente creamos la variable para el arreglo y asignamos los valores, en este caso del 1 al 8 los cuales se almacenaran en la variable que creamos.
+
+Recorremos el arreglo mediante un bucle que se repita a través de cada elemento.
+
+Luego verificaremos mediante la condición SI si el numero es par o si es impar y damos instrucción que nos imprima el resultado con su anotación
+
+Esperando el siguiente resultado:
+
+1 El resultado es impar
+2 El resultado es par
+3 El resultado es impar
+4 El resultado es par
+5 El resultado es impar
+6 El resultado es par
+7 El resultado es impar
+8 El resultado es par
+
+Despues agregamos el numero 9 al arreglo, esto se hace creando otra variable  y copiando los elementos de nuestra primer variable mas 1 y el resultado es que tendremos la nueva variable con los valores del 1 al 9.
+ Y ya volvemos a correr nuestro bucle esperando el siguiente resultado:
+
+1 El resultado es impar
+2 El resultado es par
+3 El resultado es impar
+4 El resultado es par
+5 El resultado es impar
+6 El resultado es par
+7 El resultado es impar
+8 El resultado es par
+9 El resultado es impar
