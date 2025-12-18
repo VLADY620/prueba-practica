@@ -1,0 +1,39 @@
+ INICIO 
+// Declaración del arreglo 
+arreglo = {1, 2, 3, 4, 5, 6, 7, 8} 
+
+// Recorrer el arreglo original y determinar si cada número es par o impar 
+
+Para cada elemento en arreglo hacer:
+SI elemento % 2 == 0 ENTONCES 
+IMPRIMIR "El número " + arreglo  "El numero es par") 
+SINO 
+IMPRIMIR "El número " + arreglo  " es impar") 
+FIN SI 
+FIN PARA 
+
+// Agregar el número 9 al arreglo 
+
+arreglo () nuevoArreglo = nuevo arreglo (numeros + 1) 
+
+// Copiar los elementos del arreglo original al nuevo 
+
+PARA arreglo DESDE 0 HASTA (numeros) - 1 HACER 
+nuevoArreglo[] = numeros[] 
+FIN PARA 
+
+// Agregar el número 9 al final del nuevo arreglo 
+nuevoArreglo [(numeros) - 1] = 9 
+
+// Asignar el nuevo arreglo a la variable original (opcional) 
+numeros = nuevoArreglo 
+
+// Mostrar el arreglo actualizado  
+
+Para cada elemento en nuevoArreglo hacer:
+SI elemento % 2 == 0 ENTONCES 
+IMPRIMIR "El número " + nuevoArreglo  "El numero es par") 
+SINO 
+IMPRIMIR "El número " + nuevoArreglo  " es impar") 
+FIN SI 
+FIN PARA 
